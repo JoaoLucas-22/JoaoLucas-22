@@ -1,23 +1,47 @@
-# Olá, eu sou o João Lucas 👋
+<div align="center">
 
-Sou estudante do curso Técnico em Desenvolvimento de Sistemas no **SESI/SENAI Itapeva**. Gosto de transformar ideias em páginas e projetos simples, claros e funcionais.
+# João Lucas
 
-### Mods para Farming Simulator 22 🚜
+**Estudante de Desenvolvimento de Sistemas · Desenvolvimento web · Mods para Farming Simulator**
 
-Há cerca de **1 ano**, edito mods para **Farming Simulator 22 (FS22)**. Meus mods já somam **mais de 100 mil downloads no KingMods**.
+[Projetos](#projetos-públicos) · [O que estudo](#o-que-estudo) · [Mods no KingMods](https://www.kingmods.net/pt/perfil/piazao22)
 
-➡️ [Veja meus mods no KingMods](https://www.kingmods.net/pt/perfil/piazao22)
+</div>
 
-### O que estou estudando
+## Sobre mim
 
-- Desenvolvimento web com **HTML** e **CSS**
-- Layouts responsivos e organização de projetos
-- Versionamento com **Git e GitHub**
+Sou estudante do curso Técnico em Desenvolvimento de Sistemas no **SESI/SENAI Itapeva**. Transformo o que aprendo em páginas, aplicações e projetos que misturam meus interesses por tecnologia, veículos e vida no campo.
 
-### Projetos
+Também edito mods para **Farming Simulator 22**, publicados como **piazao22** no KingMods.
 
-- [**Agrovant**](https://github.com/JoaoLucas-22/Agrovant) — landing page de um drone agrícola fictício.
-- [**Copa do Mundo**](https://github.com/JoaoLucas-22/Copa_do_Mundo) — página sobre a Inglaterra, sua cultura e seu futebol.
-- [**Projeto Card**](https://github.com/JoaoLucas-22/Projeto-Card) — página de cards sobre picapes.
+## O que estudo
 
-Estou sempre aprendendo e colocando em prática o que estudo. Explore meus repositórios para acompanhar os próximos projetos.
+| Área | Tecnologias e práticas |
+| --- | --- |
+| Interfaces web | HTML, CSS, JavaScript e layouts responsivos |
+| Back-end | Python, Flask e validação de formulários |
+| Banco de dados | SQL, MySQL e PostgreSQL |
+| Publicação e versionamento | Git, GitHub, Vercel e Supabase |
+| Desenvolvimento de projetos | Requisitos, organização e documentação |
+
+## Projetos públicos
+
+| Projeto | O que desenvolvi | Código |
+| --- | --- | --- |
+| **EsToDoList** | Aplicação de tarefas com login, Flask e banco no Supabase | [Repositório](https://github.com/JoaoLucas-22/Estodolist) |
+| **Taskly** | Landing page de organização dos estudos com captura de leads e e-book | [Repositório](https://github.com/JoaoLucas-22/taskly-site) |
+| **Agrovant** | Apresentação de um drone agrícola fictício em um projeto de interface web | [Repositório](https://github.com/JoaoLucas-22/Agrovant) |
+| **Projeto Card** | Cards sobre picapes, suas marcas e características | [Repositório](https://github.com/JoaoLucas-22/Projeto-Card) |
+| **Copa do Mundo** | Página sobre a Inglaterra, sua cultura e seu futebol | [Repositório](https://github.com/JoaoLucas-22/Copa_do_Mundo) |
+
+**Experimente o [EsToDoList online](https://estodolist-gamma.vercel.app).** O acesso usa o login configurado pelo responsável pelo projeto.
+
+## Mods para Farming Simulator
+
+Trabalho com edição e personalização de veículos para FS22. Esse interesse por máquinas também aparece nos temas dos meus projetos web.
+
+[**Conheça meus mods no KingMods →**](https://www.kingmods.net/pt/perfil/piazao22)
+
+---
+
+Este perfil reúne minha evolução no curso e os projetos que coloco em prática.
